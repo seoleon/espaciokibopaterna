@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peluquería en Paterna Espacio Kibo | Estilo, cuidado y atención personalizada</title>
+  <meta name="description" content="Descubre una propuesta de peluquería en Paterna centrada en el estilo, el cuidado capilar y la atención personalizada. Conoce Espacio Kibo by Victor Alonso." />
+  <style>
+    :root{
+      --bg:#f7f3ee;
+      --paper:#fffdf9;
+      --text:#1f1a17;
+      --muted:#6f655e;
+      --line:#e7ddd3;
+      --accent:#8b5e3c;
+      --accent-dark:#6f492d;
+      --max:1120px;
+      --radius:18px;
+      --shadow:0 14px 40px rgba(31,26,23,.08);
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background:linear-gradient(180deg,#f8f4ef 0%, #f3ede6 100%);
+      line-height:1.65;
+    }
+
+    a{
+      color:var(--accent-dark);
+      text-decoration:none;
+    }
+
+    a:hover{
+      text-decoration:underline;
+    }
+
+    .container{
+      width:min(92%, var(--max));
+      margin:0 auto;
+    }
+
+    .topbar{
+      padding:20px 0;
+      border-bottom:1px solid rgba(139,94,60,.10);
+      background:rgba(255,255,255,.55);
+      backdrop-filter: blur(8px);
+      position:sticky;
+      top:0;
+      z-index:20;
+    }
+
+    .topbar-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .brand{
+      font-size:14px;
+      letter-spacing:.14em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+
+    .nav{
+      display:flex;
+      gap:22px;
+      flex-wrap:wrap;
+    }
+
+    .nav a{
+      font-size:14px;
+      color:var(--text);
+    }
+
+    .hero{
+      padding:72px 0 44px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:34px;
+      align-items:center;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      padding:8px 14px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background:rgba(255,255,255,.7);
+      font-size:12px;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+      color:var(--muted);
+      margin-bottom:18px;
+    }
+
+    h1,h2,h3{
+      line-height:1.15;
+      margin:0 0 16px;
+      font-weight:700;
+    }
+
+    h1{
+      font-size:clamp(34px, 5vw, 64px);
+      letter-spacing:-0.03em;
+    }
+
+    h2{
+      font-size:clamp(28px, 3vw, 40px);
+      letter-spacing:-0.02em;
+    }
+
+    h3{
+      font-size:22px;
+    }
+
+    p{
+      margin:0 0 18px;
+      color:#302925;
+    }
+
+    .lead{
+      font-size:18px;
+      color:#433a35;
+      max-width:60ch;
+    }
+
+    .cta-row{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      margin-top:28px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 22px;
+      border-radius:999px;
+      font-weight:700;
+      transition:.2s ease;
+    }
+
+    .btn-primary{
+      background:var(--accent);
+      color:#fff;
+      box-shadow:var(--shadow);
+    }
+
+    .btn-primary:hover{
+      background:var(--accent-dark);
+      text-decoration:none;
+      transform:translateY(-1px);
+    }
+
+    .btn-secondary{
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.72);
+      color:var(--text);
+    }
+
+    .btn-secondary:hover{
+      background:#fff;
+      text-decoration:none;
+    }
+
+    .hero-card{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:28px;
+      padding:28px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .hero-card:before{
+      content:"";
+      position:absolute;
+      inset:auto -40px -40px auto;
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(139,94,60,.14) 0%, rgba(139,94,60,0) 72%);
+    }
+
+    .mini-label{
+      font-size:12px;
+      text-transform:uppercase;
+      letter-spacing:.12em;
+      color:var(--muted);
+      margin-bottom:10px;
+    }
+
+    .info-list{
+      display:grid;
+      gap:14px;
+      margin-top:18px;
+    }
+
+    .info-item{
+      padding:14px 0;
+      border-top:1px solid var(--line);
+    }
+
+    .section{
+      padding:34px 0;
+    }
+
+    .grid-3{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+
+    .card{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:24px;
+      box-shadow:var(--shadow);
+    }
+
+    .card p:last-child{
+      margin-bottom:0;
+    }
+
+    .split{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:28px;
+      align-items:start;
+    }
+
+    .panel{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:30px;
+      box-shadow:var(--shadow);
+    }
+
+    .quote{
+      font-size:20px;
+      line-height:1.5;
+      color:#3d342f;
+      margin:0 0 18px;
+    }
+
+    .muted{
+      color:var(--muted);
+    }
+
+    .nap{
+      background:#fbf8f4;
+      border:1px solid var(--line);
+      border-radius:20px;
+      padding:22px;
+    }
+
+    .nap strong{
+      display:block;
+      margin-bottom:8px;
+    }
+
+    .footer{
+      padding:40px 0 70px;
+    }
+
+    .footer-box{
+      background:var(--paper);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:30px;
+      box-shadow:var(--shadow);
+      text-align:center;
+    }
+
+    .footer-box p{
+      max-width:760px;
+      margin:0 auto 18px;
+    }
+
+    @media (max-width: 920px){
+      .hero-grid,
+      .split,
+      .grid-3{
+        grid-template-columns:1fr;
+      }
+
+      .hero{
+        padding-top:44px;
+      }
+
+      .topbar-inner{
+        flex-direction:column;
+        align-items:flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">Espacio Kibo · Paterna</div>
+      <nav class="nav">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Microsite de referencia local</span>
+          <h1>Peluquería en Paterna Espacio Kibo: una forma más cuidada de entender el estilo</h1>
+          <p class="lead">
+            La peluquería ya no se valora solo por el resultado final. También importan el criterio, el diagnóstico, la atención y la capacidad de adaptar cada servicio a la persona. Por eso merece la pena descubrir una propuesta donde técnica, imagen y experiencia de salón vayan realmente de la mano.
+          </p>
+          <p>
+            Para conocer mejor esta propuesta, puedes visitar <a href="https://www.espaciokibo.com/salon-paterna/" target="_blank" rel="noopener noreferrer">peluquería en Paterna Espacio Kibo</a>, una referencia para quienes buscan un salón con identidad, atención personalizada y una visión más completa del cuidado capilar.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://www.espaciokibo.com/salon-paterna/" target="_blank" rel="noopener noreferrer">Ver salón</a>
+            <a class="btn btn-secondary" href="#propuesta">Explorar propuesta</a>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="mini-label">Referencia local</div>
+          <h3 style="margin-top:0;">Espacio Kibo by Victor Alonso</h3>
+          <p class="muted">Salón de peluquería en Paterna orientado a la personalización, el estilo y una experiencia de cliente más cuidada.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <strong>Enfoque</strong><br>
+              Corte, color, asesoramiento y experiencia de salón.
+            </div>
+            <div class="info-item">
+              <strong>Ubicación</strong><br>
+              Carrer Metge Ballester, 18, 46980 Paterna, Valencia
+            </div>
+            <div class="info-item">
+              <strong>Contacto</strong><br>
+              961828025
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="propuesta">
+      <div class="container">
+        <h2>Una propuesta centrada en imagen, criterio y personalización</h2>
+        <p>
+          No todos los salones trabajan igual. Hay espacios donde el servicio se plantea de forma rápida y estandarizada, y otros donde el foco está en escuchar, interpretar y construir un resultado coherente con la persona. Esa diferencia se nota en el corte, en el color, en el acabado y también en la confianza con la que el cliente vive la experiencia.
+        </p>
+        <p>
+          En una buena peluquería, la imagen no se trata de forma genérica. Se analiza el tipo de cabello, la estructura del rostro, la rutina de peinado y el resultado que mejor puede encajar a medio plazo. Ese enfoque es el que convierte una visita en una experiencia realmente útil.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <h2>Servicios que marcan la diferencia</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Corte con intención</h3>
+            <p>
+              Un buen corte no solo busca forma, también equilibrio, movimiento y facilidad de mantenimiento. La diferencia está en adaptar la técnica a la textura y al estilo real de cada persona.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Color con criterio</h3>
+            <p>
+              Los trabajos de color requieren sensibilidad visual y control técnico. El objetivo no es solo cambiar el tono, sino aportar luz, armonía y naturalidad al conjunto.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Asesoramiento personalizado</h3>
+            <p>
+              Saber qué conviene hacer y qué no compensa es parte esencial del servicio. La recomendación profesional bien planteada ayuda a conseguir mejores resultados y más continuidad.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="container split">
+        <div class="panel">
+          <h2>La experiencia de salón también construye valor</h2>
+          <p>
+            La peluquería no se vive únicamente a través del espejo final. También influye el ambiente, la escucha previa, el tiempo dedicado al diagnóstico y la sensación de que cada decisión responde a una intención clara.
+          </p>
+          <p>
+            Cuando un salón cuida estos detalles, la experiencia cambia por completo. El cliente no solo recibe un servicio; siente que existe criterio, acompañamiento y una propuesta estética coherente.
+          </p>
+          <p>
+            Si quieres ampliar información sobre esta forma de entender la peluquería, aquí puedes ver la propuesta de <a href="https://www.espaciokibo.com/salon-paterna/" target="_blank" rel="noopener noreferrer">Espacio Kibo en Paterna</a>.
+          </p>
+        </div>
+
+        <div class="panel">
+          <p class="quote">
+            “Encontrar un salón que entienda tu estilo, tu cabello y tu ritmo de vida cambia por completo la relación con tu imagen.”
+          </p>
+          <p class="muted">
+            La continuidad, la confianza y la personalización son tres de los factores que convierten una peluquería en una referencia real, más allá de una visita puntual.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ubicacion">
+      <div class="container split">
+        <div>
+          <h2>Ubicación y referencia local en Paterna</h2>
+          <p>
+            Estar bien situado también facilita la continuidad del servicio. Para muchas personas, encontrar un salón de confianza en Paterna significa poder mantener su corte, su color y su estilo con más comodidad y constancia.
+          </p>
+          <p>
+            En ese contexto, <a href="https://www.espaciokibo.com/salon-paterna/" target="_blank" rel="noopener noreferrer">peluquería en Paterna Espacio Kibo</a> destaca como una opción orientada a quienes valoran una atención más cuidada, una lectura profesional del cabello y una experiencia de salón con identidad propia.
+          </p>
+        </div>
+
+        <div class="nap">
+          <strong>Espacio Kibo by Victor Alonso | Salón Peluquería Paterna</strong>
+          Carrer Metge Ballester, 18, 46980 Paterna, Valencia<br>
+          961828025
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-box">
+        <h2>Conoce más sobre Espacio Kibo</h2>
+        <p>
+          Si estás valorando una peluquería en Paterna con una propuesta centrada en el estilo, el cuidado del cabello y la atención personalizada, puedes visitar su página principal y descubrir mejor su enfoque, su ubicación y su forma de trabajar.
+        </p>
+        <a class="btn btn-primary" href="https://www.espaciokibo.com/salon-paterna/" target="_blank" rel="noopener noreferrer">Visitar Espacio Kibo</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
